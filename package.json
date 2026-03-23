@@ -1,6 +1,6 @@
 {
   "name": "@cardog/corgi",
-  "version": "2.0.1",
+  "version": "2.0.1-AV",
   "description": "Fast, offline VIN decoding for Node.js, browsers, and Cloudflare Workers. Powered by the NHTSA VPIC database.",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -108,7 +108,7 @@
     "sql.js": "^1.8.0"
   },
   "dependencies": {
-    "better-sqlite3": "^9.4.1",
+    "better-sqlite3": "^12.8.0",
     "commander": "^12.0.0"
   },
   "devDependencies": {
